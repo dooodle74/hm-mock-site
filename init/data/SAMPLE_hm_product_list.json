@@ -1,0 +1,3463 @@
+{
+    "requestDateTime": "2024-06-17 18:44:32",
+    "timeZone": "America\/New_York",
+    "productCount": 42,
+    "products": [
+        {
+            "id": "1202833001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIwMjgzMzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+            "productName": "Tie-front Poplin Blouse",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1202833001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 27.99,
+                    "minPrice": 27.99,
+                    "maxPrice": 27.99,
+                    "formattedPrice": "$27.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1202833001",
+                    "url": "\/en_ca\/productpage.1202833001.html",
+                    "colorName": "White",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIwMjgzMzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/c9\/3e\/c93e0ce159da5fdad94bc42716dc60a612975321.jpg"
+                },
+                {
+                    "articleId": "1202833002",
+                    "url": "\/en_ca\/productpage.1202833002.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIwMjgzMzAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ba\/fe\/bafe4cf8d46213f20cae2af12bac0ed55f5056a0.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/f3\/54\/f354d7b3d7c898d61102dd49bfb79c4026eac34a.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/19\/5c\/195c2dc4fea28cff1d37819cc7b0ac3e0d453aa4.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/4e\/40\/4e40c2ecf2894a3dc947c1ca740bf3153fee73ff.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/d9\/64\/d96494bb67cd1615ecb42f9c21e9641e4d02c78e.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/7e\/33\/7e33acef855fa298cbbddf74e3cce58f0915427e.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/2e\/7f\/2e7fe02b08317aef0846adbbcf49e26e7f87ebcc.jpg",
+            "colors": "FFFFFF",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/c9\/3e\/c93e0ce159da5fdad94bc42716dc60a612975321.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "white_ffffff",
+            "mainCatCode": "ladies_shirtsblouses_blouses",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1236232005",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNjIzMjAwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+            "productName": "Jersey Wrap Skort",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1236232005.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 24.99,
+                    "minPrice": 24.99,
+                    "maxPrice": 24.99,
+                    "formattedPrice": "$24.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1236232005",
+                    "url": "\/en_ca\/productpage.1236232005.html",
+                    "colorName": "Dark khaki green",
+                    "colorCode": "545349",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNjIzMjAwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/06\/4f\/064f3190da5a6803329ffdf4046f4f8f545737b5.jpg"
+                },
+                {
+                    "articleId": "1236232001",
+                    "url": "\/en_ca\/productpage.1236232001.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNjIzMjAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ea\/3b\/ea3b73cb3a52e863533d55819a15535a585cd061.jpg"
+                },
+                {
+                    "articleId": "1236232002",
+                    "url": "\/en_ca\/productpage.1236232002.html",
+                    "colorName": "Beige",
+                    "colorCode": "A1998A",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNjIzMjAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/3d\/5c\/3d5ce634e2643b7f1b93861f34ddc79c227eab97.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/c1\/f2\/c1f22f640020611a894669713e211eb9c23fe60b.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/7a\/90\/7a90b560eb863765db432eb31598d34d413ec8c6.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ee\/f8\/eef89c93c48febd5ba9fc7b7176de57edb9b4deb.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/32\/61\/326153eaee1cf8afcae6b9dbd7ac760c7b359362.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Dark khaki green",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/38\/10\/38108d36d73b8990f25ed93fa39d81f22f08e00d.jpg",
+            "colors": "545349",
+            "colourShades": "Khaki green",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/06\/4f\/064f3190da5a6803329ffdf4046f4f8f545737b5.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "green_008000",
+            "mainCatCode": "Ladies_shorts_highwaisted",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1154451010",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1NDQ1MTAxMDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+            "productName": "2-pack Cotton Poplin Pajama Shorts",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1154451010.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 24.99,
+                    "minPrice": 24.99,
+                    "maxPrice": 24.99,
+                    "formattedPrice": "$24.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1154451010",
+                    "url": "\/en_ca\/productpage.1154451010.html",
+                    "colorName": "Light blue\/striped",
+                    "colorCode": "91A0CF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1NDQ1MTAxMDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/55\/21\/5521e90a823f8f5e182890f50673a003421ddc01.jpg"
+                },
+                {
+                    "articleId": "1154451004",
+                    "url": "\/en_ca\/productpage.1154451004.html",
+                    "colorName": "Light pink\/striped",
+                    "colorCode": "DAB6D1",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1NDQ1MTAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/c4\/04\/c404a450294709f43206e891be7a2ad46ce23a31.jpg"
+                },
+                {
+                    "articleId": "1154451011",
+                    "url": "\/en_ca\/productpage.1154451011.html",
+                    "colorName": "White\/beige striped",
+                    "colorCode": "BEB5B2",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1NDQ1MTAxMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/7a\/f8\/7af87d91d031b6fa3bbf7c1ed0d56e9a3a55167a.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/01\/bc\/01bcdd1065a5c13d029afd708418b142a4663d14.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/9d\/16\/9d16011be1c919ed2b9d5dbd4522c59cdff84ecc.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/89\/34\/893492afac8e5d5b944af7483874f9ef82f2ecd7.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light blue\/striped",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/c3\/55\/c355f62dd933e13ee17c23dafe350317d563e3f4.jpg",
+            "colors": "91A0CF",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/55\/21\/5521e90a823f8f5e182890f50673a003421ddc01.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "blue_0000ff|multi_000000",
+            "mainCatCode": "ladies_nightwear_pyjamas",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1229683004",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyOTY4MzAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+            "productName": "Muslin Pajamas",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1229683004.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 39.99,
+                    "minPrice": 39.99,
+                    "maxPrice": 39.99,
+                    "formattedPrice": "$39.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1229683004",
+                    "url": "\/en_ca\/productpage.1229683004.html",
+                    "colorName": "White",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyOTY4MzAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/8f\/77\/8f777f9231a43640cf2aed7846e5bfd7be2fe4fc.jpg"
+                },
+                {
+                    "articleId": "1229683003",
+                    "url": "\/en_ca\/productpage.1229683003.html",
+                    "colorName": "Powder pink\/peaches",
+                    "colorCode": "F0EEED",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyOTY4MzAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/bf\/73\/bf731a9d20bcb25deb6836fc1d5927d302a649f1.jpg"
+                },
+                {
+                    "articleId": "1229683001",
+                    "url": "\/en_ca\/productpage.1229683001.html",
+                    "colorName": "Dark gray",
+                    "colorCode": "3A3339",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyOTY4MzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/30\/ef\/30ef22e770cb375d22f8f1a93b4c420054246ce1.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/c8\/4c\/c84cc5340b78ecfdd5756921c97bb904a2f513df.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/78\/c2\/78c21b3087f7fb3cfdffae3ab521fdf0b737d99a.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/12\/f6\/12f61d1c2ce7c276ea4821754a58dcd4b48a59a4.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/83\/2a\/832ab18f2c712b8b905acd10663eb90d8ccebf8f.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/d8\/6c\/d86c3e25232bd5acdf6cde9d47556d24411c90e6.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/55\/df\/55dff40c512bde34c52d5e0c2d1f9cf6c98829be.jpg",
+            "colors": "FFFFFF",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/8f\/77\/8f777f9231a43640cf2aed7846e5bfd7be2fe4fc.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "white_ffffff",
+            "mainCatCode": "ladies_nightwear_pyjamas",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1242284001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTI0MjI4NDAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+            "productName": "Jacquard-weave Maxi Dress",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1242284001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 59.99,
+                    "minPrice": 59.99,
+                    "maxPrice": 59.99,
+                    "formattedPrice": "$59.99"
+                }
+            ],
+            "availability": {
+                "stockState": "NotAvailable",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1242284001",
+                    "url": "\/en_ca\/productpage.1242284001.html",
+                    "colorName": "Light beige",
+                    "colorCode": "DED8C5",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTI0MjI4NDAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/75\/d2\/75d244b85b3a2eff5588860f494eda7ee2034597.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/13\/aa\/13aae9dc17e7968754f5045305945f5720646e04.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/b9\/38\/b9381a8b6d10b5557fabe2a32f32dba8cc387e20.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/66\/8c\/668c4392e054665e00007a7035bce22d534f9d39.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/16\/c1\/16c1c3c33eaef781cd37b18fa3d0a2613e36062c.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/91\/0f\/910f98cf757e50d9b169f5d3873feb8e9668d5df.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/a0\/28\/a0281b30ff8adaf69ac7588d731ae5c56b95118f.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light beige",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/07\/80\/0780b80599aa6256bfe84717f3592192da074643.jpg",
+            "colors": "DED8C5",
+            "colourShades": "Ecru|Ivory|Taupe|Wheat",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/75\/d2\/75d244b85b3a2eff5588860f494eda7ee2034597.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc",
+            "mainCatCode": "ladies_dresses_maxidresses",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "0910568001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDkxMDU2ODAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTgzMzs0Nzs_e4",
+            "productName": "MAMA 2-pack Tights 40 Denier",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0910568001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 14.99,
+                    "minPrice": 14.99,
+                    "maxPrice": 14.99,
+                    "formattedPrice": "$14.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0910568001",
+                    "url": "\/en_ca\/productpage.0910568001.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDkxMDU2ODAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTgzMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/2f\/31\/2f310f0405a84b6edc0055919c6002361e829039.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/80\/51\/8051abd96236a1d2cd93c6d0ccb1cdfbc9b36242.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Black",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/2f\/31\/2f310f0405a84b6edc0055919c6002361e829039.jpg",
+            "colors": "272628",
+            "colourShades": "Charcoal",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/2f\/31\/2f310f0405a84b6edc0055919c6002361e829039.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "black_000000",
+            "promoMarkerText": "New Low Price",
+            "mainCatCode": "ladies_basics_lingerie"
+        },
+        {
+            "id": "1065654040",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2NTY1NDA0MDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+            "productName": "Loose Fit Hoodie",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1065654040.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 49.99,
+                    "minPrice": 49.99,
+                    "maxPrice": 49.99,
+                    "formattedPrice": "$49.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1065654040",
+                    "url": "\/en_ca\/productpage.1065654040.html",
+                    "colorName": "Black\/Nirvana",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2NTY1NDA0MDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/16\/2b\/162b782baff20aa8a9858edb12cff8444c53b9d7.jpg"
+                },
+                {
+                    "articleId": "1065654028",
+                    "url": "\/en_ca\/productpage.1065654028.html",
+                    "colorName": "Light gray melange\/Formula 1",
+                    "colorCode": "BEBEBE",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2NTY1NDAyODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/c6\/86\/c6863af688104995a6dd5fa5283079aaf84a6967.jpg"
+                },
+                {
+                    "articleId": "1065654031",
+                    "url": "\/en_ca\/productpage.1065654031.html",
+                    "colorName": "Purple\/X-Men",
+                    "colorCode": "C7BDDC",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2NTY1NDAzMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/09\/a4\/09a426f28a5cdb9dbb4d0fdbcde21a3f94906a6a.jpg"
+                },
+                {
+                    "articleId": "1065654032",
+                    "url": "\/en_ca\/productpage.1065654032.html",
+                    "colorName": "Cream\/Felix the Cat",
+                    "colorCode": "DFD8C9",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2NTY1NDAzMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/61\/48\/6148ea34101a23a8ad95c69e7298d1b82dde4b38.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/0b\/6c\/0b6c1c615ada42eb5af9209a54ed6324cb175e27.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/91\/01\/910166faeffd56ce778de150e2f8e491280ccc71.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Black\/Nirvana",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/16\/2b\/162b782baff20aa8a9858edb12cff8444c53b9d7.jpg",
+            "colors": "272628",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/16\/2b\/162b782baff20aa8a9858edb12cff8444c53b9d7.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "black_000000|multi_000000",
+            "mainCatCode": "men_hoodiessweatshirts_hoodies",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1129809014",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEyOTgwOTAxNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+            "productName": "5-pack Short Cotton Boxer Shorts",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1129809014.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 29.99,
+                    "minPrice": 29.99,
+                    "maxPrice": 29.99,
+                    "formattedPrice": "$29.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1129809014",
+                    "url": "\/en_ca\/productpage.1129809014.html",
+                    "colorName": "Red\/black",
+                    "colorCode": "5B313D",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEyOTgwOTAxNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/77\/75\/77754f8d574af9efd747ec409e1e1b0abf2cdf42.jpg"
+                },
+                {
+                    "articleId": "1129809006",
+                    "url": "\/en_ca\/productpage.1129809006.html",
+                    "colorName": "Light blue",
+                    "colorCode": "8C93A8",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEyOTgwOTAwNjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/1f\/3a\/1f3a20bb43c1d7d8961564c6703eae059e9c659b.jpg"
+                },
+                {
+                    "articleId": "1129809002",
+                    "url": "\/en_ca\/productpage.1129809002.html",
+                    "colorName": "Gray\/black",
+                    "colorCode": "504F53",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEyOTgwOTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/30\/0f\/300f5c001e6250a8791f2f9f10378e9495aef78c.jpg"
+                },
+                {
+                    "articleId": "1129809001",
+                    "url": "\/en_ca\/productpage.1129809001.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEyOTgwOTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/3a\/c7\/3ac702fb6c64fe556b5033b0656e87bc64a5f921.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/77\/a3\/77a3cf9baedd3b7ef2257aaf0b61f0ed60ef9d90.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/b5\/a3\/b5a30c66e4dd54df11446c52bc20173a78c521f4.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/fe\/07\/fe0747625fd03003c2d297744392f6f73a6ee330.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/d8\/9f\/d89f5cdb262d91f4e554dfa4301e413d15d8e800.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Red\/black",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/d1\/78\/d1782d8ba63a99099f1f700443b0167a8389e68e.jpg",
+            "colors": "5B313D",
+            "colourShades": "Burgundy|Dark maroon|Dark red",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/77\/75\/77754f8d574af9efd747ec409e1e1b0abf2cdf42.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "black_000000|gray_808080|multi_000000|red_ff0000",
+            "mainCatCode": "men_underwear_trunks",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "0972640105",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDEwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+            "productName": "Loose Fit T-shirt",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0972640105.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 24.99,
+                    "minPrice": 24.99,
+                    "maxPrice": 24.99,
+                    "formattedPrice": "$24.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0972640105",
+                    "url": "\/en_ca\/productpage.0972640105.html",
+                    "colorName": "Light beige\/Snoopy",
+                    "colorCode": "DED8C5",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDEwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/f2\/32\/f232460af555daded20c9d5894b11f17565b464c.jpg"
+                },
+                {
+                    "articleId": "0972640104",
+                    "url": "\/en_ca\/productpage.0972640104.html",
+                    "colorName": "Black\/Formula 1",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDEwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/b4\/1a\/b41a773257dbbc38367653d655a942234c714326.jpg"
+                },
+                {
+                    "articleId": "0972640077",
+                    "url": "\/en_ca\/productpage.0972640077.html",
+                    "colorName": "White\/The Godfather",
+                    "colorCode": "F4F3E9",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA3NzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/0a\/7a\/0a7a496a5a58f57fdd11c360efc29250d9fe8c95.jpg"
+                },
+                {
+                    "articleId": "0972640075",
+                    "url": "\/en_ca\/productpage.0972640075.html",
+                    "colorName": "White\/Discovery Channel",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA3NTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/81\/8c\/818cd0bba7795270b30853b6d44564276af4772e.jpg"
+                },
+                {
+                    "articleId": "0972640094",
+                    "url": "\/en_ca\/productpage.0972640094.html",
+                    "colorName": "Black\/Gorillaz",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA5NDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/79\/23\/792384d57044c215a1875ef57f021032bb5f2838.jpg"
+                },
+                {
+                    "articleId": "0972640092",
+                    "url": "\/en_ca\/productpage.0972640092.html",
+                    "colorName": "White\/Bob Marley",
+                    "colorCode": "F4F3E9",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA5MjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/89\/d1\/89d1ef91c9d77bd11403ee4c48ddf95e91d6e3f0.jpg"
+                },
+                {
+                    "articleId": "0972640084",
+                    "url": "\/en_ca\/productpage.0972640084.html",
+                    "colorName": "White\/Red Hot Chili Peppers",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA4NDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/60\/d2\/60d2f9f8de27bb0be42730acf4dc781bb8851315.jpg"
+                },
+                {
+                    "articleId": "0972640070",
+                    "url": "\/en_ca\/productpage.0972640070.html",
+                    "colorName": "White\/Kodak",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA3MDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/5a\/15\/5a158fbbf0dc828d146e4bbf90620dcc008447c7.jpg"
+                },
+                {
+                    "articleId": "0972640093",
+                    "url": "\/en_ca\/productpage.0972640093.html",
+                    "colorName": "White\/Felix the Cat",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA5MzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/7e\/67\/7e670e9db4363bd1e2cfa21ae4352c5c5112baee.jpg"
+                },
+                {
+                    "articleId": "0972640067",
+                    "url": "\/en_ca\/productpage.0972640067.html",
+                    "colorName": "White\/The Simpsons",
+                    "colorCode": "E8E4D5",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA2NzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/95\/b5\/95b5260d1022e1bbf5a233315acd2bbbceef549d.jpg"
+                },
+                {
+                    "articleId": "0972640080",
+                    "url": "\/en_ca\/productpage.0972640080.html",
+                    "colorName": "Beige\/The Offspring",
+                    "colorCode": "C0BBAD",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3MjY0MDA4MDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/4d\/fb\/4dfb3e6ce16e0075c2418a468ea33375324f9ef4.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/dd\/47\/dd47151419f28f583be4ee03f6bcc26c5e832e95.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/17\/68\/176880c3183c476cf21bffc9a1d706340a0fe600.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light beige\/Snoopy",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/f2\/32\/f232460af555daded20c9d5894b11f17565b464c.jpg",
+            "colors": "DED8C5",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/f2\/32\/f232460af555daded20c9d5894b11f17565b464c.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc|multi_000000",
+            "mainCatCode": "men_tshirtstanks_shortsleeve",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1224159001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNDE1OTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+            "productName": "Crossover Sandals",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1224159001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 34.99,
+                    "minPrice": 34.99,
+                    "maxPrice": 34.99,
+                    "formattedPrice": "$34.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1224159001",
+                    "url": "\/en_ca\/productpage.1224159001.html",
+                    "colorName": "Beige",
+                    "colorCode": "D9D1BD",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNDE1OTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/42\/a5\/42a5400e930a8fe0707abbd76b13284defb40c9a.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/97\/8c\/978ca9952e6657619891e0e7d7e6a00d510dbb40.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/4a\/84\/4a8433d37b365a7d1649232321cc9711fcb8eeab.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Beige",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/f0\/eb\/f0eb446c4be8d22ee5e21660fa3fb402bd703893.jpg",
+            "colors": "D9D1BD",
+            "colourShades": "Ecru|Ivory|Taupe|Wheat",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/42\/a5\/42a5400e930a8fe0707abbd76b13284defb40c9a.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc",
+            "mainCatCode": "men_shoes_sandals_espandrillos",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "0742400163",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDc0MjQwMDE2MzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+            "productName": "Socks",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0742400163.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 7.99,
+                    "minPrice": 7.99,
+                    "maxPrice": 7.99,
+                    "formattedPrice": "$7.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0742400163",
+                    "url": "\/en_ca\/productpage.0742400163.html",
+                    "colorName": "White\/sage green",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDc0MjQwMDE2MzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/e2\/c5\/e2c50903aa56c3aa2323ef6c3825fdee553f20bc.jpg"
+                },
+                {
+                    "articleId": "0742400164",
+                    "url": "\/en_ca\/productpage.0742400164.html",
+                    "colorName": "White\/black",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDc0MjQwMDE2NDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/6b\/c0\/6bc0a930644b642fee3ae7392539ee989bbf0a3e.jpg"
+                },
+                {
+                    "articleId": "0742400161",
+                    "url": "\/en_ca\/productpage.0742400161.html",
+                    "colorName": "Beige\/palm trees",
+                    "colorCode": "B1AAA7",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDc0MjQwMDE2MTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/39\/b9\/39b97e37d598cacc35c652b2532ed8c44b28881b.jpg"
+                },
+                {
+                    "articleId": "0742400165",
+                    "url": "\/en_ca\/productpage.0742400165.html",
+                    "colorName": "Black\/palm trees",
+                    "colorCode": "303033",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDc0MjQwMDE2NTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/8c\/44\/8c445796961dee566c2a65e267ef2fa885c24fd1.jpg"
+                },
+                {
+                    "articleId": "0742400156",
+                    "url": "\/en_ca\/productpage.0742400156.html",
+                    "colorName": "Gray\/patterned",
+                    "colorCode": "A5A5A5",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDc0MjQwMDE1NjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/3b\/0d\/3b0d93ad68596793ce19c1ddb9f32193fc9743ec.jpg"
+                },
+                {
+                    "articleId": "0742400158",
+                    "url": "\/en_ca\/productpage.0742400158.html",
+                    "colorName": "Beige\/candy canes",
+                    "colorCode": "EEECE0",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDc0MjQwMDE1ODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/95\/fa\/95fa4dd4dd1b83cad49c0b2a7424df80d66f35ec.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/a0\/a0\/a0a09426748267d864599ad681f973b2cd2ec9ca.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White\/sage green",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/e2\/c5\/e2c50903aa56c3aa2323ef6c3825fdee553f20bc.jpg",
+            "colors": "FFFFFF",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/e2\/c5\/e2c50903aa56c3aa2323ef6c3825fdee553f20bc.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "multi_000000|white_ffffff",
+            "mainCatCode": "men_socks",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1003662002",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAwMzY2MjAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTk4MTs0Nzs_e4",
+            "productName": "Loose Fit T-shirt",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1003662002.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 9.99,
+                    "minPrice": 9.99,
+                    "maxPrice": 9.99,
+                    "formattedPrice": "$9.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1003662002",
+                    "url": "\/en_ca\/productpage.1003662002.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAwMzY2MjAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTk4MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a9\/dc\/a9dc669589ad414b8442a37f29441cd45675fbe1.jpg"
+                },
+                {
+                    "articleId": "1003662001",
+                    "url": "\/en_ca\/productpage.1003662001.html",
+                    "colorName": "White",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAwMzY2MjAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTk4MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/2c\/8d\/2c8d61b4dcc740a6c49f75f8dec7976231930905.jpg"
+                },
+                {
+                    "articleId": "1003662053",
+                    "url": "\/en_ca\/productpage.1003662053.html",
+                    "colorName": "Dark gray",
+                    "colorCode": "5C595B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAwMzY2MjA1MzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTk4MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/68\/56\/685689600cc87898e22722b94cdfdfb0bed2fefb.jpg"
+                },
+                {
+                    "articleId": "1003662012",
+                    "url": "\/en_ca\/productpage.1003662012.html",
+                    "colorName": "Light beige",
+                    "colorCode": "C0BBAD",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAwMzY2MjAxMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTk4MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/33\/12\/3312f54f1dc9cd71a47eee22ab953b6e6deb9c08.jpg"
+                },
+                {
+                    "articleId": "1003662057",
+                    "url": "\/en_ca\/productpage.1003662057.html",
+                    "colorName": "Light green",
+                    "colorCode": "C2CEBD",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAwMzY2MjA1NzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTk4MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/d5\/0d\/d50d462287d5f17db742fc143e1314dd8c07c101.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/8f\/26\/8f267c393c14bcf30e70fd24224be89ef5a8c18d.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ae\/b6\/aeb6f716b0d500ebf597ad15bb1f6fe7c8393675.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/a9\/cc\/a9cc259de832875f19af81698e742a1ae2e48b72.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Black",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/fe\/98\/fe983c9a3374686f2cd2c0fdc96036a530917bbc.jpg",
+            "colors": "272628",
+            "colourShades": "Charcoal",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/a9\/dc\/a9dc669589ad414b8442a37f29441cd45675fbe1.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "black_000000",
+            "mainCatCode": "men_tshirtstanks_shortsleeve"
+        },
+        {
+            "id": "1159381020",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1OTM4MTAyMDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+            "productName": "5-pack Cotton Bodysuits",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1159381020.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 24.99,
+                    "minPrice": 24.99,
+                    "maxPrice": 24.99,
+                    "formattedPrice": "$24.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1159381020",
+                    "url": "\/en_ca\/productpage.1159381020.html",
+                    "colorName": "Dusty green\/frogs",
+                    "colorCode": "88948C",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1OTM4MTAyMDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/73\/c4\/73c439f0b017f3b4b8ab4adade3a4af51684caeb.jpg"
+                },
+                {
+                    "articleId": "1159381015",
+                    "url": "\/en_ca\/productpage.1159381015.html",
+                    "colorName": "Light pink\/dotted",
+                    "colorCode": "DBC2C2",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1OTM4MTAxNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/6f\/a1\/6fa16f5af386f70746aa4ef657b1c76441e9e63d.jpg"
+                },
+                {
+                    "articleId": "1159381014",
+                    "url": "\/en_ca\/productpage.1159381014.html",
+                    "colorName": "Gray\/clouds",
+                    "colorCode": "AAAAAA",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1OTM4MTAxNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/9c\/11\/9c119383d3a2a5cf00ba65ccf958a4dae1b55389.jpg"
+                },
+                {
+                    "articleId": "1159381018",
+                    "url": "\/en_ca\/productpage.1159381018.html",
+                    "colorName": "Light Pink\/strawberries",
+                    "colorCode": "BBCBB7",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1OTM4MTAxODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/45\/5c\/455c226f3125ffed613565fc3bcfb2eda9d49fd8.jpg"
+                },
+                {
+                    "articleId": "1159381017",
+                    "url": "\/en_ca\/productpage.1159381017.html",
+                    "colorName": "Light yellow\/Bee Happy",
+                    "colorCode": "EBE0BF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1OTM4MTAxNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/89\/e3\/89e35f4bdf8ed320fb8a28aa43085ccc0b519724.jpg"
+                },
+                {
+                    "articleId": "1159381019",
+                    "url": "\/en_ca\/productpage.1159381019.html",
+                    "colorName": "Beige\/hearts",
+                    "colorCode": "9E826B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1OTM4MTAxOTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/e3\/70\/e3702ac6c89adce3721581558f7a4de11df8e7e5.jpg"
+                },
+                {
+                    "articleId": "1159381011",
+                    "url": "\/en_ca\/productpage.1159381011.html",
+                    "colorName": "Beige\/turtles",
+                    "colorCode": "88948C",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE1OTM4MTAxMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/f2\/bb\/f2bb6506297c435e39268c5b508f4764d886b809.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/04\/18\/04185bf1f2dbffa30b8f82acfed862abfe7e174e.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/e7\/d2\/e7d292db54004805e86b117a601c9c1371b43f02.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Dusty green\/frogs",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/73\/c4\/73c439f0b017f3b4b8ab4adade3a4af51684caeb.jpg",
+            "colors": "88948C",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/73\/c4\/73c439f0b017f3b4b8ab4adade3a4af51684caeb.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "green_008000|gray_808080|multi_000000|white_ffffff",
+            "mainCatCode": "kids_baby_boy_clothing_bodysuits_shortsleeve",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1237381001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNzM4MTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+            "productName": "2-piece Cotton Jersey Set",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1237381001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 19.99,
+                    "minPrice": 19.99,
+                    "maxPrice": 19.99,
+                    "formattedPrice": "$19.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1237381001",
+                    "url": "\/en_ca\/productpage.1237381001.html",
+                    "colorName": "White\/floral",
+                    "colorCode": "ECE9E2",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNzM4MTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/53\/e7\/53e7484c3eb1e0e9eee45a4017d9f176c30bde34.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/2b\/0f\/2b0fe4f198ed83f738f995c95fc7f17ac35205cf.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/19\/0f\/190f9598417536ab745d29c64f1745bca418b000.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/e3\/6f\/e36ff03f0733c75f0d12e006ed49ee15d7cdfd68.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/bd\/e1\/bde1487588de53e156a35a7d960d0d1d9fb29675.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White\/floral",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/0d\/29\/0d2974a1002923f06706a9a4dc75de1dcda859ee.jpg",
+            "colors": "ECE9E2",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/53\/e7\/53e7484c3eb1e0e9eee45a4017d9f176c30bde34.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "multi_000000|white_ffffff",
+            "mainCatCode": "kids_baby_girl_clothing_tops_tanktops",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1247397001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTI0NzM5NzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+            "productName": "Curved Gift Box",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1247397001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 2.99,
+                    "minPrice": 2.99,
+                    "maxPrice": 2.99,
+                    "formattedPrice": "$2.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1247397001",
+                    "url": "\/en_ca\/productpage.1247397001.html",
+                    "colorName": "White\/teddy bears",
+                    "colorCode": "EEEDE4",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTI0NzM5NzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/9d\/34\/9d344d4c220145ced4352b3b9405ccca68ed5700.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/9f\/42\/9f428c81d89a9c71936da1304e6704d29cef2bc1.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/d4\/4f\/d44f9ad248176ad166de7e8eab88174a76834236.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White\/teddy bears",
+            "quantity": "74 g",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/9d\/34\/9d344d4c220145ced4352b3b9405ccca68ed5700.jpg",
+            "colors": "EEEDE4",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/9d\/34\/9d344d4c220145ced4352b3b9405ccca68ed5700.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "multi_000000|white_ffffff",
+            "mainCatCode": "kids_new_born_accessories",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1237085002",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNzA4NTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+            "productName": "2-pack Cotton Bloomers",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1237085002.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 12.99,
+                    "minPrice": 12.99,
+                    "maxPrice": 12.99,
+                    "formattedPrice": "$12.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1237085002",
+                    "url": "\/en_ca\/productpage.1237085002.html",
+                    "colorName": "Beige\/floral",
+                    "colorCode": "C7B4A6",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNzA4NTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/97\/00\/97005de77e7e2a5a3482e657adac0723598f9167.jpg"
+                },
+                {
+                    "articleId": "1237085001",
+                    "url": "\/en_ca\/productpage.1237085001.html",
+                    "colorName": "Coral\/floral",
+                    "colorCode": "E2A6A3",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzNzA4NTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/9a\/6a\/9a6a642e88128f28d48bbf7db0aff54e1b40b840.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ba\/53\/ba53fb1661246039f49063c69800caf2b60f647e.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Beige\/floral",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/97\/00\/97005de77e7e2a5a3482e657adac0723598f9167.jpg",
+            "colors": "C7B4A6",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/97\/00\/97005de77e7e2a5a3482e657adac0723598f9167.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc|gray_808080",
+            "mainCatCode": "kids_baby_girl_clothing_shorts",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "0982528021",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk4MjUyODAyMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+            "productName": "Sneakers",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0982528021.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 29.99,
+                    "minPrice": 29.99,
+                    "maxPrice": 29.99,
+                    "formattedPrice": "$29.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0982528021",
+                    "url": "\/en_ca\/productpage.0982528021.html",
+                    "colorName": "White",
+                    "colorCode": "F0F1F0",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk4MjUyODAyMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/3b\/b5\/3bb51fb0efb6e6d0e7cba3b790bca0ea67443cb8.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/47\/5a\/475ac204f9c22025832de27651901c110019dba8.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/80\/94\/8094a4eefebeedb9b6efea960834fa156c436a73.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/3b\/b5\/3bb51fb0efb6e6d0e7cba3b790bca0ea67443cb8.jpg",
+            "colors": "F0F1F0",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/3b\/b5\/3bb51fb0efb6e6d0e7cba3b790bca0ea67443cb8.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "multi_000000|white_ffffff",
+            "mainCatCode": "kids_baby_boy_shoes_trainers",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1060876001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2MDg3NjAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTQ3Nzs0Nzs_e4",
+            "productName": "Cotton Overall Shorts",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1060876001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 17.99,
+                    "minPrice": 17.99,
+                    "maxPrice": 17.99,
+                    "formattedPrice": "$17.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1060876001",
+                    "url": "\/en_ca\/productpage.1060876001.html",
+                    "colorName": "Light blue",
+                    "colorCode": "8898BA",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2MDg3NjAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTQ3Nzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/5a\/83\/5a833d1fb9a6d7f26c3d152944de7ee0abba271d.jpg"
+                },
+                {
+                    "articleId": "1060876016",
+                    "url": "\/en_ca\/productpage.1060876016.html",
+                    "colorName": "White\/floral",
+                    "colorCode": "ECE7E1",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2MDg3NjAxNjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTQ3Nzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/e6\/03\/e603520405a722824dc86127c1f6b0927adfe3c7.jpg"
+                },
+                {
+                    "articleId": "1060876012",
+                    "url": "\/en_ca\/productpage.1060876012.html",
+                    "colorName": "White",
+                    "colorCode": "EEEDE4",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTA2MDg3NjAxMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTQ3Nzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/1b\/2b\/1b2b554d23aec1f81d2e867bc4d1ee2b65d0a3dd.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/82\/5f\/825f47f93a0bee2d5dfe2e06f489e524f8076f17.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/4c\/0f\/4c0f6e18f2d6ffaae1345275006983a8300ef10f.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/51\/e4\/51e47564e91edd17f4d2ba037aea6b10495d4025.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/a1\/4e\/a14e58fdd2038994df5dd25075cbcdebd911d8f7.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/9c\/e3\/9ce38ca88123fbde7491411ac3bced941ea10b83.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light blue",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/5a\/83\/5a833d1fb9a6d7f26c3d152944de7ee0abba271d.jpg",
+            "colors": "8898BA",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/5a\/83\/5a833d1fb9a6d7f26c3d152944de7ee0abba271d.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "blue_0000ff",
+            "mainCatCode": "kids_baby_girl_clothing_shorts_dungaree"
+        },
+        {
+            "id": "1239088004",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzOTA4ODAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+            "productName": "Cotton Jersey T-shirt",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1239088004.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 5.99,
+                    "minPrice": 5.99,
+                    "maxPrice": 5.99,
+                    "formattedPrice": "$5.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1239088004",
+                    "url": "\/en_ca\/productpage.1239088004.html",
+                    "colorName": "Natural white\/dotted",
+                    "colorCode": "DFD8C9",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzOTA4ODAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ba\/ae\/baae76ef71820e4b4c740e55afd2b06d6fb27b75.jpg"
+                },
+                {
+                    "articleId": "1239088006",
+                    "url": "\/en_ca\/productpage.1239088006.html",
+                    "colorName": "Natural white\/patterned",
+                    "colorCode": "EEEDE4",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzOTA4ODAwNjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/2a\/e4\/2ae4e858d9bd260be38828cb89ebb968a28554c0.jpg"
+                },
+                {
+                    "articleId": "1239088001",
+                    "url": "\/en_ca\/productpage.1239088001.html",
+                    "colorName": "Light red\/Kindness",
+                    "colorCode": "CF3F3B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzOTA4ODAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/23\/f1\/23f181a0cf094726d912c7ae0bb6f3c27b38089a.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ed\/14\/ed14f49bd730a7ae39e5b6e8c6c18b839609c74f.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Natural white\/dotted",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/ba\/ae\/baae76ef71820e4b4c740e55afd2b06d6fb27b75.jpg",
+            "colors": "DFD8C9",
+            "colourShades": "Ecru|Ivory|Taupe|Wheat",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/ba\/ae\/baae76ef71820e4b4c740e55afd2b06d6fb27b75.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "white_ffffff",
+            "mainCatCode": "kids_boys_clothing_tshirtsshirts_tshirts",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1137239038",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzNzIzOTAzODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+            "productName": "Printed Sweatshirt",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1137239038.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 24.99,
+                    "minPrice": 24.99,
+                    "maxPrice": 24.99,
+                    "formattedPrice": "$24.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1137239038",
+                    "url": "\/en_ca\/productpage.1137239038.html",
+                    "colorName": "Turquoise\/Gabby's Dollhouse",
+                    "colorCode": "CBDDD8",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzNzIzOTAzODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/95\/e2\/95e2e93ba6d1c12afe9b9f1464529573d086a661.jpg"
+                },
+                {
+                    "articleId": "1137239026",
+                    "url": "\/en_ca\/productpage.1137239026.html",
+                    "colorName": "White\/Pok\u00e9mon",
+                    "colorCode": "F0F1F0",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzNzIzOTAyNjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/d7\/c0\/d7c075896785b9e9bc7fcecc026c85190ccb67b2.jpg"
+                },
+                {
+                    "articleId": "1137239021",
+                    "url": "\/en_ca\/productpage.1137239021.html",
+                    "colorName": "Light pink\/SmileyWorld\u00ae",
+                    "colorCode": "EBD4E2",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzNzIzOTAyMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/22\/f9\/22f9a861570781bfce33de4e77e7c8fd510acced.jpg"
+                },
+                {
+                    "articleId": "1137239010",
+                    "url": "\/en_ca\/productpage.1137239010.html",
+                    "colorName": "Light gray\/Pok\u00e9mon",
+                    "colorCode": "AFAFAF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzNzIzOTAxMDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a5\/72\/a57286bc26008c80e6f230faecbef71ff5716bf4.jpg"
+                },
+                {
+                    "articleId": "1137239011",
+                    "url": "\/en_ca\/productpage.1137239011.html",
+                    "colorName": "Purple\/Hello Kitty",
+                    "colorCode": "8A6AA4",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzNzIzOTAxMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/63\/78\/63788f87653c94b371f29d12ea9548a4c82bef8e.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/3e\/c4\/3ec45805d501ac78865ef8763b80fb742695195c.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Turquoise\/Gabby's Dollhouse",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/95\/e2\/95e2e93ba6d1c12afe9b9f1464529573d086a661.jpg",
+            "colors": "CBDDD8",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/95\/e2\/95e2e93ba6d1c12afe9b9f1464529573d086a661.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "multi_000000|turquoise_40e0d0",
+            "mainCatCode": "kids_girls_clothing_jumperssweatshirts_sweatshirts",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1148379004",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE0ODM3OTAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+            "productName": "Flounce-trimmed Swimsuit",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1148379004.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 23.99,
+                    "minPrice": 23.99,
+                    "maxPrice": 23.99,
+                    "formattedPrice": "$23.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1148379004",
+                    "url": "\/en_ca\/productpage.1148379004.html",
+                    "colorName": "Light pink\/ice cream cone",
+                    "colorCode": "CAA8C3",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE0ODM3OTAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a4\/b7\/a4b7fb13b5b972943cd393388e9d93534a3c62b9.jpg"
+                },
+                {
+                    "articleId": "1148379002",
+                    "url": "\/en_ca\/productpage.1148379002.html",
+                    "colorName": "Dark gray\/checked",
+                    "colorCode": "E9DFCB",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE0ODM3OTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/98\/c8\/98c8210cdb5a97c8179aba7fa2d3d0fea70d43f9.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/8d\/45\/8d459deb9b68dd7b1b9927a023c7abfa8ee6d595.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light pink\/ice cream cone",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/a4\/b7\/a4b7fb13b5b972943cd393388e9d93534a3c62b9.jpg",
+            "colors": "CAA8C3",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/a4\/b7\/a4b7fb13b5b972943cd393388e9d93534a3c62b9.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "multi_000000",
+            "mainCatCode": "kids_girls_clothing_swimwear_swimsuits",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1239115001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzOTExNTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+            "productName": "Hooded Twill Jacket",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1239115001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 29.99,
+                    "minPrice": 29.99,
+                    "maxPrice": 29.99,
+                    "formattedPrice": "$29.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1239115001",
+                    "url": "\/en_ca\/productpage.1239115001.html",
+                    "colorName": "Blue",
+                    "colorCode": "79829D",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzOTExNTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/01\/ce\/01ce0961c0da422ad36ec36bbf8439cf6cd7ed13.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/51\/67\/5167476b888f13ce0d24e708a677b137eafeec88.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Blue",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/01\/ce\/01ce0961c0da422ad36ec36bbf8439cf6cd7ed13.jpg",
+            "colors": "79829D",
+            "colourShades": "Blue gray|Bright blue|Pastel blue|Royal blue",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/01\/ce\/01ce0961c0da422ad36ec36bbf8439cf6cd7ed13.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "blue_0000ff",
+            "mainCatCode": "kids_boys_clothing_jumperssweatshirts_hoodies_zipup",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1245505003",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTI0NTUwNTAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+            "productName": "Flared Leggings",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1245505003.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 12.99,
+                    "minPrice": 12.99,
+                    "maxPrice": 12.99,
+                    "formattedPrice": "$12.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1245505003",
+                    "url": "\/en_ca\/productpage.1245505003.html",
+                    "colorName": "Light pink\/strawberries",
+                    "colorCode": "C1A59D",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTI0NTUwNTAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/b4\/f8\/b4f8de79cecacbb1edc058142ba3958eb21a08af.jpg"
+                },
+                {
+                    "articleId": "1245505001",
+                    "url": "\/en_ca\/productpage.1245505001.html",
+                    "colorName": "Natural white\/floral",
+                    "colorCode": "DFD8C9",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTI0NTUwNTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ec\/55\/ec559f925aaa1d5889dbfc0b4e32ce5488c8394e.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ed\/57\/ed5716067e5ae0cf2b79d3bb505b6840e92d1f2a.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light pink\/strawberries",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/b4\/f8\/b4f8de79cecacbb1edc058142ba3958eb21a08af.jpg",
+            "colors": "C1A59D",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/b4\/f8\/b4f8de79cecacbb1edc058142ba3958eb21a08af.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "multi_000000|pink_ffc0cb",
+            "mainCatCode": "kids_clothing_trousersjeans_leggingstreggings",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "0679687085",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDY3OTY4NzA4NTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDI4NTs0Nzs_e4",
+            "productName": "7-pack Ankle Socks",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0679687085.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 12.99,
+                    "minPrice": 12.99,
+                    "maxPrice": 12.99,
+                    "formattedPrice": "$12.99"
+                }
+            ],
+            "availability": {
+                "stockState": "NotAvailable",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0679687085",
+                    "url": "\/en_ca\/productpage.0679687085.html",
+                    "colorName": "Yellow\/pink",
+                    "colorCode": "F3DA97",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDY3OTY4NzA4NTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDI4NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/14\/3d\/143d4f797f206744026333848d9d1ca4f927dde9.jpg"
+                },
+                {
+                    "articleId": "0679687059",
+                    "url": "\/en_ca\/productpage.0679687059.html",
+                    "colorName": "White",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDY3OTY4NzA1OTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDI4NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/da\/df\/dadf20778357c4dca924dd69a7de78a696006a64.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ef\/37\/ef37fb42a1866aa68335556079280eb2cb271ea0.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Yellow\/pink",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/14\/3d\/143d4f797f206744026333848d9d1ca4f927dde9.jpg",
+            "colors": "F3DA97",
+            "colourShades": "Bright yellow|Lemon|Light yellow",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/14\/3d\/143d4f797f206744026333848d9d1ca4f927dde9.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "green_008000|orange_ffa500|pink_ffc0cb|purple_800080|yellow_ffff00",
+            "mainCatCode": "kids_girls_clothing_sockstights_socks"
+        },
+        {
+            "id": "1178477012",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3ODQ3NzAxMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+            "productName": "Porcelain Cup",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1178477012.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 7.99,
+                    "minPrice": 7.99,
+                    "maxPrice": 7.99,
+                    "formattedPrice": "$7.99"
+                }
+            ],
+            "availability": {
+                "stockState": "NotAvailable",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1178477012",
+                    "url": "\/en_ca\/productpage.1178477012.html",
+                    "colorName": "White\/striped",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3ODQ3NzAxMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/cd\/25\/cd25ff8e97176ee9b64aec1cc35e0661debbd53f.jpg"
+                },
+                {
+                    "articleId": "1178477005",
+                    "url": "\/en_ca\/productpage.1178477005.html",
+                    "colorName": "White\/leopard print",
+                    "colorCode": "ECEBE9",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3ODQ3NzAwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/bb\/70\/bb709530282ff78cef46982bf52f712da787c856.jpg"
+                },
+                {
+                    "articleId": "1178477009",
+                    "url": "\/en_ca\/productpage.1178477009.html",
+                    "colorName": "Blue\/striped",
+                    "colorCode": "758BAB",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3ODQ3NzAwOTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/1b\/9d\/1b9d2d69b6ffe1bf8590c75d18e1a4f43ef7a7a4.jpg"
+                },
+                {
+                    "articleId": "1178477010",
+                    "url": "\/en_ca\/productpage.1178477010.html",
+                    "colorName": "Orange\/striped",
+                    "colorCode": "D8732B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3ODQ3NzAxMDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a1\/83\/a1836674f761e20dadb86522d0185f1737ac6699.jpg"
+                },
+                {
+                    "articleId": "1178477002",
+                    "url": "\/en_ca\/productpage.1178477002.html",
+                    "colorName": "Green\/patterned",
+                    "colorCode": "005C43",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3ODQ3NzAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ee\/6d\/ee6db7eaffa5c3229992d7eb2c53cd4276a3b502.jpg"
+                },
+                {
+                    "articleId": "1178477003",
+                    "url": "\/en_ca\/productpage.1178477003.html",
+                    "colorName": "Light beige\/patterned",
+                    "colorCode": "C9C4BA",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3ODQ3NzAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/1f\/2a\/1f2a3bed25a761ce6b34360d44924f71ec720f11.jpg"
+                },
+                {
+                    "articleId": "1178477001",
+                    "url": "\/en_ca\/productpage.1178477001.html",
+                    "colorName": "Black\/patterned",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3ODQ3NzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/e9\/61\/e961a6d6ae2cc580c1e559a84dd36302d0a84bbd.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/da\/e4\/dae45210406a427b1624d51ae0e959c4292d4538.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White\/striped",
+            "quantity": "380 g",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/cd\/25\/cd25ff8e97176ee9b64aec1cc35e0661debbd53f.jpg",
+            "colors": "272628",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/cd\/25\/cd25ff8e97176ee9b64aec1cc35e0661debbd53f.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "multi_000000|white_ffffff",
+            "mainCatCode": "home_kitchen_servingware",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "0806581027",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDgwNjU4MTAyNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+            "productName": "Small Side Table",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0806581027.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 29.99,
+                    "minPrice": 29.99,
+                    "maxPrice": 29.99,
+                    "formattedPrice": "$29.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0806581027",
+                    "url": "\/en_ca\/productpage.0806581027.html",
+                    "colorName": "Light beige",
+                    "colorCode": "BBB190",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDgwNjU4MTAyNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/4e\/5c\/4e5c658f10103aa62e7932f5fb365b6eec8f4c8c.jpg"
+                },
+                {
+                    "articleId": "0806581017",
+                    "url": "\/en_ca\/productpage.0806581017.html",
+                    "colorName": "Pink",
+                    "colorCode": "E1A09F",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDgwNjU4MTAxNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/7d\/be\/7dbe30880768d7bd7fd125310e16591f67bf22c8.jpg"
+                },
+                {
+                    "articleId": "0806581028",
+                    "url": "\/en_ca\/productpage.0806581028.html",
+                    "colorName": "Beige",
+                    "colorCode": "C08C66",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDgwNjU4MTAyODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ae\/29\/ae29369339944fb6eec3e50304ef42480f91093d.jpg"
+                },
+                {
+                    "articleId": "0806581021",
+                    "url": "\/en_ca\/productpage.0806581021.html",
+                    "colorName": "Light blue",
+                    "colorCode": "82AAD3",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDgwNjU4MTAyMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mjs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/8e\/75\/8e7542e239ccc27ecfbe002c531705b67a68f12c.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/71\/3d\/713ded9daf2f4914cdc194d990e361e9a05a6f0a.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light beige",
+            "quantity": "1.478 kg",
+            "isPreShopping": false,
+            "isOnline": true,
+            "homewareStyles": "Side Table",
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/4e\/5c\/4e5c658f10103aa62e7932f5fb365b6eec8f4c8c.jpg",
+            "colors": "BBB190",
+            "colourShades": "Ecru|Taupe|Wheat",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/4e\/5c\/4e5c658f10103aa62e7932f5fb365b6eec8f4c8c.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc",
+            "mainCatCode": "home_furnitures_tables",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1227103002",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNzEwMzAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+            "productName": "Mirror with Straw Frame",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1227103002.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 44.99,
+                    "minPrice": 44.99,
+                    "maxPrice": 44.99,
+                    "formattedPrice": "$44.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1227103002",
+                    "url": "\/en_ca\/productpage.1227103002.html",
+                    "colorName": "Light beige",
+                    "colorCode": "CDB892",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNzEwMzAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7Mzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/86\/87\/86871f9ded611a46fe1bb55d60742c0f879341bf.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/eb\/29\/eb29d198328943cb6ab42e1f0ed942e572c8b63a.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/e8\/0a\/e80a23118bc4b0d77cb13eb7583b19ff8604634a.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light beige",
+            "quantity": "1.195 kg",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/2c\/7d\/2c7d3efd32f5f295c8a6bba361c7aed61d9717f2.jpg",
+            "colors": "CDB892",
+            "colourShades": "Ecru|Taupe|Wheat",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/86\/87\/86871f9ded611a46fe1bb55d60742c0f879341bf.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc",
+            "mainCatCode": "home_decorations_mirrors",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1231209001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzMTIwOTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+            "productName": "Cotton Runner Rug",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1231209001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 99,
+                    "minPrice": 99,
+                    "maxPrice": 99,
+                    "formattedPrice": "$99.00"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1231209001",
+                    "url": "\/en_ca\/productpage.1231209001.html",
+                    "colorName": "Natural white",
+                    "colorCode": "DFD7CA",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIzMTIwOTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NDs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/48\/d6\/48d6ed5e4590c09eed5139ba72dbe63e0b05a3d2.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/76\/f0\/76f09187aa44f57c8d194f80bfc227c89b749481.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/88\/7a\/887aae45bf40851475f7b0d5ef237fb3f3e5e2c4.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/03\/c2\/03c2b3e6345099af63bc15ff4a20339a2ad4c13a.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Natural white",
+            "quantity": "2.9 kg",
+            "isPreShopping": false,
+            "isOnline": true,
+            "homewareStyles": "Runner",
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/48\/d6\/48d6ed5e4590c09eed5139ba72dbe63e0b05a3d2.jpg",
+            "colors": "DFD7CA",
+            "colourShades": "Ecru|Ivory|Taupe|Wheat",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/48\/d6\/48d6ed5e4590c09eed5139ba72dbe63e0b05a3d2.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "white_ffffff",
+            "mainCatCode": "home_textiles_rugs_runners",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "1223929002",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyMzkyOTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+            "productName": "House-shaped Pencil Holder",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1223929002.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 9.99,
+                    "minPrice": 9.99,
+                    "maxPrice": 9.99,
+                    "formattedPrice": "$9.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1223929002",
+                    "url": "\/en_ca\/productpage.1223929002.html",
+                    "colorName": "Dusty pink",
+                    "colorCode": "C0A499",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyMzkyOTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/86\/70\/8670e3178ebe054e1731a6bdfb5f30a60130bd38.jpg"
+                },
+                {
+                    "articleId": "1223929001",
+                    "url": "\/en_ca\/productpage.1223929001.html",
+                    "colorName": "Light gray",
+                    "colorCode": "BCBDBE",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyMzkyOTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7NTs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/99\/96\/99961db3f48b36b59fa09ddbb680f5778adf0e51.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/2c\/2e\/2c2e7dba9cdec3c14133702c72bcf73d3a72d8e0.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Dusty pink",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/86\/70\/8670e3178ebe054e1731a6bdfb5f30a60130bd38.jpg",
+            "colors": "C0A499",
+            "colourShades": "Coral|Dusty pink|Light pink|Salmon",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/86\/70\/8670e3178ebe054e1731a6bdfb5f30a60130bd38.jpg",
+            "newArrival": true,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "pink_ffc0cb",
+            "mainCatCode": "home_kidsbaby_storage",
+            "sellingAttribute": "New Arrival"
+        },
+        {
+            "id": "0802828001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDgwMjgyODAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTgzNzs0Nzs_e4",
+            "productName": "3-pack Forks",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0802828001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "whitePrice",
+                    "price": 16.99,
+                    "minPrice": 16.99,
+                    "maxPrice": 16.99,
+                    "formattedPrice": "$16.99"
+                }
+            ],
+            "availability": {
+                "stockState": "NotAvailable",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0802828001",
+                    "url": "\/en_ca\/productpage.0802828001.html",
+                    "colorName": "Gold-colored",
+                    "colorCode": "B1A646",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDgwMjgyODAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTgzNzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/e6\/99\/e69934074d35e24d6f8a2bdf053fabf7e69eb32c.jpg"
+                },
+                {
+                    "articleId": "0802828003",
+                    "url": "\/en_ca\/productpage.0802828003.html",
+                    "colorName": "Silver-colored",
+                    "colorCode": "ABAAAA",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDgwMjgyODAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7Izs7MTgzNzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/95\/14\/951483f95306fcd9d603740d7576cf42bd4d7a29.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/16\/68\/1668faf1f9fb2678df67b3895475d00ad0f6262c.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Gold-colored",
+            "quantity": "140 g",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/e6\/99\/e69934074d35e24d6f8a2bdf053fabf7e69eb32c.jpg",
+            "colors": "B1A646",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/e6\/99\/e69934074d35e24d6f8a2bdf053fabf7e69eb32c.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "gold-colored_ffd700",
+            "mainCatCode": "home_kitchen_servingware"
+        },
+        {
+            "id": "1131079002",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+            "productName": "Cotton Jersey Top",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1131079002.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 5.99,
+                    "minPrice": 5.99,
+                    "maxPrice": 5.99,
+                    "formattedPrice": "$5.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 6.99,
+                    "minPrice": 6.99,
+                    "maxPrice": 6.99,
+                    "formattedPrice": "$6.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1131079002",
+                    "url": "\/en_ca\/productpage.1131079002.html",
+                    "colorName": "White",
+                    "colorCode": "ECEDEC",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/c1\/c0\/c1c0aa7d7acad2b656053f6fe2627ee35d1ec1d6.jpg"
+                },
+                {
+                    "articleId": "1131079001",
+                    "url": "\/en_ca\/productpage.1131079001.html",
+                    "colorName": "Black",
+                    "colorCode": "6E7B6B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/69\/e9\/69e9c329f41081b7b8e28400c21193e02044eb4d.jpg"
+                },
+                {
+                    "articleId": "1131079005",
+                    "url": "\/en_ca\/productpage.1131079005.html",
+                    "colorName": "Dark gray",
+                    "colorCode": "515359",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/b8\/9c\/b89c6b8739265a75a8a33fa0f78915249736f711.jpg"
+                },
+                {
+                    "articleId": "1131079019",
+                    "url": "\/en_ca\/productpage.1131079019.html",
+                    "colorName": "Dusty green",
+                    "colorCode": "6E7B6B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAxOTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/07\/a2\/07a266ade9cabf3d145e7c7f58651f39a8f77248.jpg"
+                },
+                {
+                    "articleId": "1131079017",
+                    "url": "\/en_ca\/productpage.1131079017.html",
+                    "colorName": "Light pink",
+                    "colorCode": "BEAEB3",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAxNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/93\/8a\/938a8e6f1caa46b605f11820f1bab6c17c737cf0.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-14%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/f9\/b9\/f9b95a2a997acd25584a966702d13daf8b7ff181.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/c1\/c0\/c1c0aa7d7acad2b656053f6fe2627ee35d1ec1d6.jpg",
+            "colors": "ECEDEC",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/c1\/c0\/c1c0aa7d7acad2b656053f6fe2627ee35d1ec1d6.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "white_ffffff",
+            "mainCatCode": "ladies_basics_tops_shortsleeve"
+        },
+        {
+            "id": "1229048001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyOTA0ODAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+            "productName": "Ribbed Button-front Bodysuit",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1229048001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 5.99,
+                    "minPrice": 5.99,
+                    "maxPrice": 5.99,
+                    "formattedPrice": "$5.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 19.99,
+                    "minPrice": 19.99,
+                    "maxPrice": 19.99,
+                    "formattedPrice": "$19.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1229048001",
+                    "url": "\/en_ca\/productpage.1229048001.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyOTA0ODAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/02\/71\/0271d64c0eea44788deba451bbb9da12e80afdbe.jpg"
+                },
+                {
+                    "articleId": "1229048002",
+                    "url": "\/en_ca\/productpage.1229048002.html",
+                    "colorName": "White",
+                    "colorCode": "FDFDFC",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyOTA0ODAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/bb\/c1\/bbc12fc10b09454ec4e0d913e2a967cb877c48d6.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-70%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/1e\/74\/1e740e42ba8009a2421858ccdfc33927db30bfaf.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/67\/67\/676753566b03f9012435530f315f6403715179dc.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/29\/2e\/292e9c9848ede5127d27d3353ae05572cef4337a.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/2f\/95\/2f95f2ef6c4c7e106e703531e26bc1cfe0bd1881.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/5a\/36\/5a3610b58ad52847b0aa4e151dcf248f877183ed.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Black",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/a5\/95\/a5954ff66acd9b142e7e507cead895aa0b047a5d.jpg",
+            "colors": "272628",
+            "colourShades": "Charcoal",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/02\/71\/0271d64c0eea44788deba451bbb9da12e80afdbe.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "black_000000",
+            "mainCatCode": "ladies_tops_bodys"
+        },
+        {
+            "id": "1131079001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+            "productName": "Cotton Jersey Top",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1131079001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 5.99,
+                    "minPrice": 5.99,
+                    "maxPrice": 5.99,
+                    "formattedPrice": "$5.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 6.99,
+                    "minPrice": 6.99,
+                    "maxPrice": 6.99,
+                    "formattedPrice": "$6.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1131079001",
+                    "url": "\/en_ca\/productpage.1131079001.html",
+                    "colorName": "Black",
+                    "colorCode": "6E7B6B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/69\/e9\/69e9c329f41081b7b8e28400c21193e02044eb4d.jpg"
+                },
+                {
+                    "articleId": "1131079005",
+                    "url": "\/en_ca\/productpage.1131079005.html",
+                    "colorName": "Dark gray",
+                    "colorCode": "515359",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/b8\/9c\/b89c6b8739265a75a8a33fa0f78915249736f711.jpg"
+                },
+                {
+                    "articleId": "1131079019",
+                    "url": "\/en_ca\/productpage.1131079019.html",
+                    "colorName": "Dusty green",
+                    "colorCode": "6E7B6B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAxOTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/07\/a2\/07a266ade9cabf3d145e7c7f58651f39a8f77248.jpg"
+                },
+                {
+                    "articleId": "1131079002",
+                    "url": "\/en_ca\/productpage.1131079002.html",
+                    "colorName": "White",
+                    "colorCode": "ECEDEC",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/c1\/c0\/c1c0aa7d7acad2b656053f6fe2627ee35d1ec1d6.jpg"
+                },
+                {
+                    "articleId": "1131079017",
+                    "url": "\/en_ca\/productpage.1131079017.html",
+                    "colorName": "Light pink",
+                    "colorCode": "BEAEB3",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTEzMTA3OTAxNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/93\/8a\/938a8e6f1caa46b605f11820f1bab6c17c737cf0.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-14%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/a4\/bb\/a4bb11723ffe7acf0060e0b5a1d13881382ae8b9.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Black",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/69\/e9\/69e9c329f41081b7b8e28400c21193e02044eb4d.jpg",
+            "colors": "6E7B6B",
+            "colourShades": "Charcoal",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/69\/e9\/69e9c329f41081b7b8e28400c21193e02044eb4d.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "black_000000",
+            "mainCatCode": "ladies_basics_tops_shortsleeve"
+        },
+        {
+            "id": "1174186005",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3NDE4NjAwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+            "productName": "Mock Turtleneck Crop Top",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1174186005.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 5.99,
+                    "minPrice": 5.99,
+                    "maxPrice": 5.99,
+                    "formattedPrice": "$5.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 15.99,
+                    "minPrice": 15.99,
+                    "maxPrice": 15.99,
+                    "formattedPrice": "$15.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1174186005",
+                    "url": "\/en_ca\/productpage.1174186005.html",
+                    "colorName": "White\/black striped",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3NDE4NjAwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/63\/fd\/63fd54f9517610e4f596f080b4b6e8cc9e58f438.jpg"
+                },
+                {
+                    "articleId": "1174186007",
+                    "url": "\/en_ca\/productpage.1174186007.html",
+                    "colorName": "Pigeon blue",
+                    "colorCode": "687182",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3NDE4NjAwNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a1\/cd\/a1cd6ab01acfc2156451a94b36342afff3df31a6.jpg"
+                },
+                {
+                    "articleId": "1174186003",
+                    "url": "\/en_ca\/productpage.1174186003.html",
+                    "colorName": "Light beige",
+                    "colorCode": "D4CDC4",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3NDE4NjAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/c3\/fd\/c3fd9f4c89710e4c909b49cf9103496298fdeca5.jpg"
+                },
+                {
+                    "articleId": "1174186001",
+                    "url": "\/en_ca\/productpage.1174186001.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3NDE4NjAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/8b\/fe\/8bfe12920092d7545e6fccfea10c1dc9a95cb942.jpg"
+                },
+                {
+                    "articleId": "1174186008",
+                    "url": "\/en_ca\/productpage.1174186008.html",
+                    "colorName": "Gray melange",
+                    "colorCode": "636367",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3NDE4NjAwODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/fa\/52\/fa5245d1daf6e9a77f3be7d68ba8aadf7e2c0fda.jpg"
+                },
+                {
+                    "articleId": "1174186012",
+                    "url": "\/en_ca\/productpage.1174186012.html",
+                    "colorName": "Light green",
+                    "colorCode": "828C6E",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE3NDE4NjAxMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/45\/19\/4519c50b278861a308d7c8d095113ff178701c40.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-63%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/86\/b5\/86b59862c596405e89f03be378568e7d6db228e7.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ac\/da\/acdaebc9b2b25efda698e97afd9dbcf78544515f.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/69\/04\/69045e58230c240e2a3864620e768a83212c294c.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "White\/black striped",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/d5\/24\/d52439d06ae5eccd5be6600a2ba33767a5b7a7f9.jpg",
+            "colors": "272628",
+            "colourShades": "Charcoal",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/63\/fd\/63fd54f9517610e4f596f080b4b6e8cc9e58f438.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "black_000000|multi_000000|white_ffffff",
+            "mainCatCode": "ladies_tops_croppedtops"
+        },
+        {
+            "id": "1226714001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNjcxNDAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+            "productName": "Rectangular Sunglasses",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1226714001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 10.99,
+                    "minPrice": 10.99,
+                    "maxPrice": 10.99,
+                    "formattedPrice": "$10.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 17.99,
+                    "minPrice": 17.99,
+                    "maxPrice": 17.99,
+                    "formattedPrice": "$17.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1226714001",
+                    "url": "\/en_ca\/productpage.1226714001.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNjcxNDAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/e1\/7f\/e17fa808062b9545836ac26cbb9496ac0b9180fc.jpg"
+                },
+                {
+                    "articleId": "1226714002",
+                    "url": "\/en_ca\/productpage.1226714002.html",
+                    "colorName": "Brown",
+                    "colorCode": "53443C",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNjcxNDAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/78\/e3\/78e31440539dd1bdbac050bbb08728b171eed772.jpg"
+                },
+                {
+                    "articleId": "1226714004",
+                    "url": "\/en_ca\/productpage.1226714004.html",
+                    "colorName": "Light taupe",
+                    "colorCode": "9F978F",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNjcxNDAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/5c\/06\/5c06d4254f98ee69c975b88706c3e145314fdf2d.jpg"
+                },
+                {
+                    "articleId": "1226714003",
+                    "url": "\/en_ca\/productpage.1226714003.html",
+                    "colorName": "Blue",
+                    "colorCode": "4C5164",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIyNjcxNDAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/21\/f6\/21f6cd15b3c724c5d8c6275648a183d37f774e24.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-39%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/c6\/e2\/c6e2fd7c990d068bce2ec0dfb4408a226cbe6c18.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/e9\/88\/e98847dcc21a829bf00f81b670f7b5d8f1f34456.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/25\/7c\/257c84724787b969451b822c2c490dc591562023.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Black",
+            "quantity": "47 g",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/9b\/5b\/9b5bd697c998c50b2fdb348e199adb6fcaaef7e3.jpg",
+            "colors": "272628",
+            "colourShades": "Charcoal",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/e1\/7f\/e17fa808062b9545836ac26cbb9496ac0b9180fc.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "black_000000",
+            "mainCatCode": "ladies_accessories_sunglasses"
+        },
+        {
+            "id": "1185568002",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE4NTU2ODAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE3NjU7NDc7_e4",
+            "productName": "Aviator Jacket",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1185568002.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 90.99,
+                    "minPrice": 90.99,
+                    "maxPrice": 90.99,
+                    "formattedPrice": "$90.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 108,
+                    "minPrice": 108,
+                    "maxPrice": 108,
+                    "formattedPrice": "$108.00"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1185568002",
+                    "url": "\/en_ca\/productpage.1185568002.html",
+                    "colorName": "Dark brown",
+                    "colorCode": "3B312B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE4NTU2ODAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE3NjU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/d2\/66\/d26660506bd6c34ccc595fe66797272646c810b4.jpg"
+                },
+                {
+                    "articleId": "1185568006",
+                    "url": "\/en_ca\/productpage.1185568006.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTE4NTU2ODAwNjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE3NjU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/f5\/54\/f554c35c06b6c059bc741e09bb73594030e5074f.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-16%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/db\/dd\/dbdd0f059028098c24b355e4bf46f30060ab53c0.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/be\/b0\/beb02dd2f2b5b1839b1c0bb5fdc1329d0849650e.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/d0\/7f\/d07ff0b377409d9366eca027c49d142289bac2fc.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/12\/67\/1267f210debf4253f62f52243b458f31aa49cf2b.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ec\/10\/ec10b740944cbae7beb1061057c58d02c3b6be32.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Dark brown",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/4b\/fe\/4bfe19b702acfa9ef0ec5e69abfd75b92ff735c3.jpg",
+            "colors": "3B312B",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/d2\/66\/d26660506bd6c34ccc595fe66797272646c810b4.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "brown_a52a2a|multi_000000",
+            "mainCatCode": "ladies_jacketscoats_biker"
+        },
+        {
+            "id": "0714026068",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA2ODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+            "productName": "Slim Fit Suit Pants",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0714026068.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 25.99,
+                    "minPrice": 25.99,
+                    "maxPrice": 25.99,
+                    "formattedPrice": "$25.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 49.99,
+                    "minPrice": 49.99,
+                    "maxPrice": 49.99,
+                    "formattedPrice": "$49.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0714026068",
+                    "url": "\/en_ca\/productpage.0714026068.html",
+                    "colorName": "Light beige",
+                    "colorCode": "EFEFDF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA2ODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/9a\/11\/9a113712bb917e853c24d444d7bf6dda63e84f0b.jpg"
+                },
+                {
+                    "articleId": "0714026062",
+                    "url": "\/en_ca\/productpage.0714026062.html",
+                    "colorName": "Dark gray melange",
+                    "colorCode": "62615E",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA2MjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/76\/6c\/766c477495a958d3bf6038e2f8b2c06210d62b10.jpg"
+                },
+                {
+                    "articleId": "0714026067",
+                    "url": "\/en_ca\/productpage.0714026067.html",
+                    "colorName": "Navy blue",
+                    "colorCode": "2B2C32",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA2NzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/5b\/f9\/5bf9197fd13ada1508fa158c644706e00950545a.jpg"
+                },
+                {
+                    "articleId": "0714026064",
+                    "url": "\/en_ca\/productpage.0714026064.html",
+                    "colorName": "Dark gray-green",
+                    "colorCode": "6F746D",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA2NDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/36\/01\/3601f280eb67da28ab6b48b8680e98708839b80c.jpg"
+                },
+                {
+                    "articleId": "0714026044",
+                    "url": "\/en_ca\/productpage.0714026044.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA0NDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/c7\/ff\/c7ff2ba7d6eca8119908fcd7daf9066d3a8412dd.jpg"
+                },
+                {
+                    "articleId": "0714026063",
+                    "url": "\/en_ca\/productpage.0714026063.html",
+                    "colorName": "Dark blue",
+                    "colorCode": "54586D",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA2MzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/62\/11\/62113c6e65de7c487e6383791d920266f51e2ac5.jpg"
+                },
+                {
+                    "articleId": "0714026050",
+                    "url": "\/en_ca\/productpage.0714026050.html",
+                    "colorName": "Dark blue",
+                    "colorCode": "54586D",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA1MDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a4\/32\/a43255f60a4afe35803978e791b009f025e6de44.jpg"
+                },
+                {
+                    "articleId": "0714026052",
+                    "url": "\/en_ca\/productpage.0714026052.html",
+                    "colorName": "Dark gray",
+                    "colorCode": "383A3D",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDcxNDAyNjA1MjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzE7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/9e\/23\/9e23b124ab9b2c6ce8cb932ba871f240b0f4a5ef.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-48%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/fa\/6a\/fa6afb123091a3a90facb0b34fd0e44503e18761.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light beige",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/9a\/11\/9a113712bb917e853c24d444d7bf6dda63e84f0b.jpg",
+            "colors": "EFEFDF",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/9a\/11\/9a113712bb917e853c24d444d7bf6dda63e84f0b.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc",
+            "mainCatCode": "men_blazerssuits_trousers"
+        },
+        {
+            "id": "0965257012",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk2NTI1NzAxMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+            "productName": "Regular Fit Linen-blend Shirt",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0965257012.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 16.99,
+                    "minPrice": 16.99,
+                    "maxPrice": 16.99,
+                    "formattedPrice": "$16.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 37.99,
+                    "minPrice": 37.99,
+                    "maxPrice": 37.99,
+                    "formattedPrice": "$37.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0965257012",
+                    "url": "\/en_ca\/productpage.0965257012.html",
+                    "colorName": "Light beige",
+                    "colorCode": "EFEFDF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk2NTI1NzAxMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/d5\/9a\/d59a0a9ccd4cc6ddeff0ffec007ae718b82e70fe.jpg"
+                },
+                {
+                    "articleId": "0965257022",
+                    "url": "\/en_ca\/productpage.0965257022.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk2NTI1NzAyMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/f7\/fc\/f7fc4504943c0e170725142acbb5374d2c14f4c4.jpg"
+                },
+                {
+                    "articleId": "0965257021",
+                    "url": "\/en_ca\/productpage.0965257021.html",
+                    "colorName": "Dark blue",
+                    "colorCode": "566173",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk2NTI1NzAyMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/1c\/12\/1c128de18d1c30890a24c617cfd4068e1550a41f.jpg"
+                },
+                {
+                    "articleId": "0965257027",
+                    "url": "\/en_ca\/productpage.0965257027.html",
+                    "colorName": "Beige\/white striped",
+                    "colorCode": "A9A39B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk2NTI1NzAyNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a6\/5d\/a65df46f86aacea6810db45ec34ad818cad86370.jpg"
+                },
+                {
+                    "articleId": "0965257026",
+                    "url": "\/en_ca\/productpage.0965257026.html",
+                    "colorName": "Turquoise",
+                    "colorCode": "6B797B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk2NTI1NzAyNjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzI7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/e7\/b3\/e7b31aff1944367889bd047a12c4f8e6147b7a54.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-55%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/c7\/9f\/c79fbf3111dbeac6ee1614215ec0240362cb5896.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ca\/70\/ca70b222db37ccd5737d02c8f295c1d646e8a81e.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/3c\/ba\/3cbaeb3a87a5f9afa0ee2dc8b447176d039ab44a.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light beige",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/45\/8b\/458bfb5a7651bf3e9f399873b2e10e379f20aa2e.jpg",
+            "colors": "EFEFDF",
+            "colourShades": "Cream|Gray white|Ivory|White gray",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/d5\/9a\/d59a0a9ccd4cc6ddeff0ffec007ae718b82e70fe.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc",
+            "mainCatCode": "men_shirts_casual"
+        },
+        {
+            "id": "0976709004",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+            "productName": "Slim Fit Easy-iron Shirt",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0976709004.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 15.99,
+                    "minPrice": 15.99,
+                    "maxPrice": 15.99,
+                    "formattedPrice": "$15.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 24.99,
+                    "minPrice": 24.99,
+                    "maxPrice": 24.99,
+                    "formattedPrice": "$24.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0976709004",
+                    "url": "\/en_ca\/productpage.0976709004.html",
+                    "colorName": "Navy blue\/dotted",
+                    "colorCode": "2D3446",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/5c\/9d\/5c9dc841e49f65fd382f7432cfd152284fd88efe.jpg"
+                },
+                {
+                    "articleId": "0976709045",
+                    "url": "\/en_ca\/productpage.0976709045.html",
+                    "colorName": "Light blue\/striped",
+                    "colorCode": "AFBFDF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTA0NTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/59\/86\/5986a512988d4ad9de735c5e9851c3731544ebb3.jpg"
+                },
+                {
+                    "articleId": "0976709001",
+                    "url": "\/en_ca\/productpage.0976709001.html",
+                    "colorName": "White",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/9b\/60\/9b60a9a4ddc60dc099c140d3ddf0831c83edfbad.jpg"
+                },
+                {
+                    "articleId": "0976709060",
+                    "url": "\/en_ca\/productpage.0976709060.html",
+                    "colorName": "White\/gray striped",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTA2MDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/74\/75\/747530cd49cb4397b4edec352fb3a565d5480a69.jpg"
+                },
+                {
+                    "articleId": "0976709003",
+                    "url": "\/en_ca\/productpage.0976709003.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/1f\/2c\/1f2cbaabf4c3a97674acbfa042b2b90227380fc8.jpg"
+                },
+                {
+                    "articleId": "0976709046",
+                    "url": "\/en_ca\/productpage.0976709046.html",
+                    "colorName": "Light blue\/checked",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTA0NjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/7d\/8a\/7d8a0bd53acc7153c36e90affbdc0b8bb79ba50f.jpg"
+                },
+                {
+                    "articleId": "0976709006",
+                    "url": "\/en_ca\/productpage.0976709006.html",
+                    "colorName": "Navy blue",
+                    "colorCode": "393B47",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTAwNjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/86\/b6\/86b6f0a5fa2daf8c1292f8857e6905e3e18e8904.jpg"
+                },
+                {
+                    "articleId": "0976709055",
+                    "url": "\/en_ca\/productpage.0976709055.html",
+                    "colorName": "Light blue",
+                    "colorCode": "AFBFDF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTA1NTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a2\/62\/a262ed84a28da53193d665d965a5b42318fa953f.jpg"
+                },
+                {
+                    "articleId": "0976709002",
+                    "url": "\/en_ca\/productpage.0976709002.html",
+                    "colorName": "White\/black dotted",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk3NjcwOTAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzM7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/be\/18\/be186d772aac3aa301a0e362a41ff9a47c152830.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-36%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/88\/17\/88177c37389a33747460e404d1d4f3fab0de248e.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/3c\/01\/3c019d2a74bd48f1a303d429f3bc893a0789238e.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/90\/8c\/908c637835dcd70fc1a01d8b389ad945b1b96897.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/ef\/3f\/ef3f9a02597c4ec6e6ec26dbf13927a1b3435383.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/5f\/b1\/5fb1210423a1c23254dce42505c622fdcef7c3d2.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Navy blue\/dotted",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/d6\/3a\/d63a5e6f5528e395b24ac155accd446e215cf25b.jpg",
+            "colors": "2D3446",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/5c\/9d\/5c9dc841e49f65fd382f7432cfd152284fd88efe.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "blue_0000ff",
+            "mainCatCode": "men_shirt_dressed_slimfit"
+        },
+        {
+            "id": "1219297001",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIxOTI5NzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+            "productName": "Slim Fit Linen Suit Pants",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1219297001.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 40.99,
+                    "minPrice": 40.99,
+                    "maxPrice": 40.99,
+                    "formattedPrice": "$40.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 69.99,
+                    "minPrice": 69.99,
+                    "maxPrice": 69.99,
+                    "formattedPrice": "$69.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1219297001",
+                    "url": "\/en_ca\/productpage.1219297001.html",
+                    "colorName": "Light beige",
+                    "colorCode": "EFEFDF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIxOTI5NzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/bc\/70\/bc70a9cf4eb5cfee71d0d812d4a3c943f15ce244.jpg"
+                },
+                {
+                    "articleId": "1219297006",
+                    "url": "\/en_ca\/productpage.1219297006.html",
+                    "colorName": "Dark beige",
+                    "colorCode": "736A63",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIxOTI5NzAwNjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/eb\/28\/eb28c996f3b65e20bdf182e2d082016e61aa469c.jpg"
+                },
+                {
+                    "articleId": "1219297003",
+                    "url": "\/en_ca\/productpage.1219297003.html",
+                    "colorName": "Light blue",
+                    "colorCode": "C8D0DB",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIxOTI5NzAwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/f7\/7c\/f77ccf7645ffccef35a1e68d84d1c5553706d5c1.jpg"
+                },
+                {
+                    "articleId": "1219297005",
+                    "url": "\/en_ca\/productpage.1219297005.html",
+                    "colorName": "Light gray",
+                    "colorCode": "C7C5C7",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIxOTI5NzAwNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/f9\/ee\/f9ee1bd498dc293e480f69f8808827eac9aaa3ad.jpg"
+                },
+                {
+                    "articleId": "1219297002",
+                    "url": "\/en_ca\/productpage.1219297002.html",
+                    "colorName": "Navy blue",
+                    "colorCode": "2D323F",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIxOTI5NzAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/70\/86\/70862752bc4b3d7c1b006eb11b1fcac75f18d90f.jpg"
+                },
+                {
+                    "articleId": "1219297004",
+                    "url": "\/en_ca\/productpage.1219297004.html",
+                    "colorName": "Gray-green",
+                    "colorCode": "5B615B",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTIxOTI5NzAwNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzQ7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/b9\/e8\/b9e81d020ca0e19c20386637ef372d0c6e607f6a.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-41%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/19\/8e\/198e9ceaf58cd1d29a4df0e39b1d45116d9d1fc8.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/b9\/2b\/b92b86c1e91dc11c5fd92fc449d83d7cad9f8300.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/d4\/04\/d404f1712159f3448ae97f1cb82a05e571758809.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Light beige",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/ae\/ec\/aeecd383a5124a7d4babb13463b58bf0ade3e8ec.jpg",
+            "colors": "EFEFDF",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/bc\/70\/bc70a9cf4eb5cfee71d0d812d4a3c943f15ce244.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc",
+            "mainCatCode": "men_blazerssuits_trousers"
+        },
+        {
+            "id": "1037593031",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAzMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+            "productName": "Regular Fit Cotton Shorts",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.1037593031.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 5.99,
+                    "minPrice": 5.99,
+                    "maxPrice": 5.99,
+                    "formattedPrice": "$5.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 23.99,
+                    "minPrice": 23.99,
+                    "maxPrice": 23.99,
+                    "formattedPrice": "$23.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "1037593031",
+                    "url": "\/en_ca\/productpage.1037593031.html",
+                    "colorName": "Beige",
+                    "colorCode": "B5AFA0",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAzMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/00\/79\/00792d85a6f093d63513805bb50755be65e625b6.jpg"
+                },
+                {
+                    "articleId": "1037593029",
+                    "url": "\/en_ca\/productpage.1037593029.html",
+                    "colorName": "Khaki green",
+                    "colorCode": "5C6054",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAyOTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/dd\/a6\/dda65d63ce74413808875fda0348e03878832232.jpg"
+                },
+                {
+                    "articleId": "1037593001",
+                    "url": "\/en_ca\/productpage.1037593001.html",
+                    "colorName": "Black",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAwMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a2\/a1\/a2a105ee22bf93da3b28deb11f9d408b2b0bff4b.jpg"
+                },
+                {
+                    "articleId": "1037593030",
+                    "url": "\/en_ca\/productpage.1037593030.html",
+                    "colorName": "Brown",
+                    "colorCode": "514439",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAzMDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/bb\/d3\/bbd36e1227fe6eca7e7039f74ed27062c15caf9c.jpg"
+                },
+                {
+                    "articleId": "1037593024",
+                    "url": "\/en_ca\/productpage.1037593024.html",
+                    "colorName": "Pink",
+                    "colorCode": "E3CFDC",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAyNDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/40\/96\/4096dc3a06ce920ae899034001bccd1bc1e21db0.jpg"
+                },
+                {
+                    "articleId": "1037593013",
+                    "url": "\/en_ca\/productpage.1037593013.html",
+                    "colorName": "White",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAxMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ef\/66\/ef6665e9b6e81010c67cabb702c2775686c3b592.jpg"
+                },
+                {
+                    "articleId": "1037593033",
+                    "url": "\/en_ca\/productpage.1037593033.html",
+                    "colorName": "Navy blue",
+                    "colorCode": "3C4252",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAzMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/59\/3d\/593d73645ca7703bb8edf25212d40406c8f73edd.jpg"
+                },
+                {
+                    "articleId": "1037593035",
+                    "url": "\/en_ca\/productpage.1037593035.html",
+                    "colorName": "Black\/patterned",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAzNTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/38\/3e\/383e42e1d66b6dc567996b4ba9b29310a671ade3.jpg"
+                },
+                {
+                    "articleId": "1037593002",
+                    "url": "\/en_ca\/productpage.1037593002.html",
+                    "colorName": "Khaki green",
+                    "colorCode": "6F7060",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MTAzNzU5MzAwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzU7NDc7_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/fb\/17\/fb17f8e810e8517805831ea91148db29a5f06f66.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-75%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/c7\/d8\/c7d8bbe9872d274aac718fb654f26bc77acc8e37.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/69\/76\/6976ae349d0cfae5b447e56854ff2ddc2cea9b10.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/9e\/54\/9e5420c84228a5e74c33459502a52a6ae5b2a0e5.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/9f\/07\/9f074cfd4b63151e817cb2b0f5c3b43a345b8836.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/99\/fe\/99fe6bbfadeb586b95e3e63b4b7516296a353f57.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Beige",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/8f\/d8\/8fd8d52f2e2c778041410f9a2727b448053ca8b7.jpg",
+            "colors": "B5AFA0",
+            "colourShades": "Ecru|Taupe|Wheat",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/00\/79\/00792d85a6f093d63513805bb50755be65e625b6.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "beige_f5f5dc",
+            "mainCatCode": "men_shorts_casual"
+        },
+        {
+            "id": "0944718064",
+            "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA2NDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+            "productName": "Patterned Swim Shorts",
+            "external": false,
+            "brandName": "H&M",
+            "url": "\/en_ca\/productpage.0944718064.html",
+            "showPriceMarker": false,
+            "prices": [
+                {
+                    "priceType": "redPrice",
+                    "price": 20.99,
+                    "minPrice": 20.99,
+                    "maxPrice": 20.99,
+                    "formattedPrice": "$20.99"
+                },
+                {
+                    "priceType": "whitePrice",
+                    "price": 29.99,
+                    "minPrice": 29.99,
+                    "maxPrice": 29.99,
+                    "formattedPrice": "$29.99"
+                }
+            ],
+            "availability": {
+                "stockState": "Available",
+                "comingSoon": false
+            },
+            "swatches": [
+                {
+                    "articleId": "0944718064",
+                    "url": "\/en_ca\/productpage.0944718064.html",
+                    "colorName": "Dark blue\/leaf-patterned",
+                    "colorCode": "222D47",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA2NDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/7a\/b8\/7ab8d9183203d036cb59c2258ea9acac7acdb0fc.jpg"
+                },
+                {
+                    "articleId": "0944718097",
+                    "url": "\/en_ca\/productpage.0944718097.html",
+                    "colorName": "Dark blue\/patterned",
+                    "colorCode": "31344A",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA5NzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/79\/6e\/796ebccec0d1a6be3e0f66d9103604d088d418ea.jpg"
+                },
+                {
+                    "articleId": "0944718107",
+                    "url": "\/en_ca\/productpage.0944718107.html",
+                    "colorName": "Dark green\/ombre",
+                    "colorCode": "47534F",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODEwNzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/b8\/b5\/b8b569f23f2ac44994b288a0065731339362303e.jpg"
+                },
+                {
+                    "articleId": "0944718083",
+                    "url": "\/en_ca\/productpage.0944718083.html",
+                    "colorName": "Gray\/striped",
+                    "colorCode": "736A63",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA4MzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/74\/1a\/741a2c7c93a9e266060411d83c0d26435248fa7b.jpg"
+                },
+                {
+                    "articleId": "0944718085",
+                    "url": "\/en_ca\/productpage.0944718085.html",
+                    "colorName": "Beige\/striped",
+                    "colorCode": "B5AFA0",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA4NTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ab\/84\/ab8467e4b0f9df8d638ef1477730547c9a873b1b.jpg"
+                },
+                {
+                    "articleId": "0944718095",
+                    "url": "\/en_ca\/productpage.0944718095.html",
+                    "colorName": "Beige\/seashells",
+                    "colorCode": "B5AFA0",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA5NTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/24\/96\/2496228fb08212cdb0123b57d82d2eeee86770dc.jpg"
+                },
+                {
+                    "articleId": "0944718102",
+                    "url": "\/en_ca\/productpage.0944718102.html",
+                    "colorName": "Black\/palm trees",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODEwMjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/af\/21\/af21eec6b909780a9c2291e5c14e7d30cd705d8b.jpg"
+                },
+                {
+                    "articleId": "0944718096",
+                    "url": "\/en_ca\/productpage.0944718096.html",
+                    "colorName": "Beige\/patterned",
+                    "colorCode": "B5AFA0",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA5NjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/97\/8c\/978ccc73a7351a6ddfd84772aaf11a7b57e945b2.jpg"
+                },
+                {
+                    "articleId": "0944718091",
+                    "url": "\/en_ca\/productpage.0944718091.html",
+                    "colorName": "Blue\/ombre",
+                    "colorCode": "6089C2",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA5MTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/fb\/8f\/fb8f5c01500a530bf52b6f72b14baee285419e03.jpg"
+                },
+                {
+                    "articleId": "0944718103",
+                    "url": "\/en_ca\/productpage.0944718103.html",
+                    "colorName": "Black\/leaf-patterned",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODEwMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/0a\/a3\/0aa3f2a44ae88f59e913e1c121e9ce0d5ec7d159.jpg"
+                },
+                {
+                    "articleId": "0944718113",
+                    "url": "\/en_ca\/productpage.0944718113.html",
+                    "colorName": "Brown\/leaf-patterned",
+                    "colorCode": "3E3838",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODExMzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/cb\/e6\/cbe6dafb3fb3ab98dbf1e502bf1af24bec4f2b1d.jpg"
+                },
+                {
+                    "articleId": "0944718118",
+                    "url": "\/en_ca\/productpage.0944718118.html",
+                    "colorName": "Light blue\/patterned",
+                    "colorCode": "6089C2",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODExODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/37\/43\/3743cc40fa4362df46c685e70cda599b3b705c14.jpg"
+                },
+                {
+                    "articleId": "0944718111",
+                    "url": "\/en_ca\/productpage.0944718111.html",
+                    "colorName": "Orange\/palm trees",
+                    "colorCode": "E3AA97",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODExMTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/a7\/bc\/a7bcc4022c6c0cde12fcdcc00492f7d3bcaadcbf.jpg"
+                },
+                {
+                    "articleId": "0944718094",
+                    "url": "\/en_ca\/productpage.0944718094.html",
+                    "colorName": "Black\/seashells",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA5NDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/05\/ce\/05ce0304987353a53a4f943a9dd294348ea0fea4.jpg"
+                },
+                {
+                    "articleId": "0944718082",
+                    "url": "\/en_ca\/productpage.0944718082.html",
+                    "colorName": "White\/mountains",
+                    "colorCode": "FFFFFF",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA4MjsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/05\/0e\/050eea49850450f3ee8665610fdd010bff86aab3.jpg"
+                },
+                {
+                    "articleId": "0944718093",
+                    "url": "\/en_ca\/productpage.0944718093.html",
+                    "colorName": "Light blue\/patterned",
+                    "colorCode": "6089C2",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA5MzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ec\/07\/ec0710d51d4a1460da055eda60587582865b2d87.jpg"
+                },
+                {
+                    "articleId": "0944718110",
+                    "url": "\/en_ca\/productpage.0944718110.html",
+                    "colorName": "Black\/palm trees",
+                    "colorCode": "272628",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODExMDsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/eb\/56\/eb568fa34d64093f1c8c0b3d257863d7ab808038.jpg"
+                },
+                {
+                    "articleId": "0944718079",
+                    "url": "\/en_ca\/productpage.0944718079.html",
+                    "colorName": "Purple\/leopard print",
+                    "colorCode": "6E5C77",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA3OTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/16\/25\/1625cf96837e2f069eb87d6f9951dc30268f1c1b.jpg"
+                },
+                {
+                    "articleId": "0944718078",
+                    "url": "\/en_ca\/productpage.0944718078.html",
+                    "colorName": "Blue\/leopard print",
+                    "colorCode": "A6A8AC",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA3ODsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/05\/cb\/05cb6913db6a5f9e3e6e33cb2b6c2956a2331f48.jpg"
+                },
+                {
+                    "articleId": "0944718077",
+                    "url": "\/en_ca\/productpage.0944718077.html",
+                    "colorName": "Pink\/patterned",
+                    "colorCode": "BDAFB3",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA3NzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/ed\/f0\/edf0bec01b6aa20983e2b4a1f5fb5e59ab89e652.jpg"
+                },
+                {
+                    "articleId": "0944718061",
+                    "url": "\/en_ca\/productpage.0944718061.html",
+                    "colorName": "Light blue\/patterned",
+                    "colorCode": "70A1D3",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA2MTsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/e3\/db\/e3db8e8aa51925372f1bf229629dd46114819959.jpg"
+                },
+                {
+                    "articleId": "0944718053",
+                    "url": "\/en_ca\/productpage.0944718053.html",
+                    "colorName": "Light yellow\/crabs",
+                    "colorCode": "E5D7B1",
+                    "trackingId": "OzI7cHJvZHVjdF9rZXk7MDk0NDcxODA1MzsjOy9mYXNoaW9uL0RFU0tUT1AvTEFORElOR19QQUdFL05BVklHQVRJT05fUkVTVUxUOyM7IztPQkpFQ1RJVkUkOzYxMzs0Nzs_e4",
+                    "productImage": "https:\/\/image.hm.com\/assets\/hm\/b3\/da\/b3daa5589534e300a698c5ee44559c6b55778568.jpg"
+                }
+            ],
+            "productMarkers": [],
+            "percentageDiscount": "-30%",
+            "images": [
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/64\/8c\/648c2f2e96464b2ec8611ee4f0f524dce9bed835.jpg"
+                },
+                {
+                    "url": "https:\/\/image.hm.com\/assets\/hm\/37\/3e\/373eb324e546e677d16a04532c6b080c8ab61f48.jpg"
+                }
+            ],
+            "hasVideo": false,
+            "colorName": "Dark blue\/leaf-patterned",
+            "isPreShopping": false,
+            "isOnline": true,
+            "modelImage": "https:\/\/image.hm.com\/assets\/hm\/7a\/b8\/7ab8d9183203d036cb59c2258ea9acac7acdb0fc.jpg",
+            "colors": "222D47",
+            "productImage": "https:\/\/image.hm.com\/assets\/hm\/7a\/b8\/7ab8d9183203d036cb59c2258ea9acac7acdb0fc.jpg",
+            "newArrival": false,
+            "isLiquidPixelUrl": false,
+            "colorWithNames": "blue_0000ff|multi_000000",
+            "mainCatCode": "men_swimwear_swimshorts"
+        }
+    ]
+}
